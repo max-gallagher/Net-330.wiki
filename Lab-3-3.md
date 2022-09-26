@@ -30,9 +30,13 @@
 
 ``
 `enable`
+
 `config t`
+
 `interface vlan (desired vlan #)`
+
 `ip helper-address (DHCP Server IP)`
+
 ``
 
 
