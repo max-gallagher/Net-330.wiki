@@ -29,13 +29,13 @@
 2. Go to CLI and follow this code format
 
 ``
-`enable`
+enable
 
-`config t`
+config t
 
-`interface vlan (desired vlan #)`
+interface vlan (desired vlan #)
 
-`ip helper-address (DHCP Server IP)`
+ip helper-address (DHCP Server IP)
 
 ``
 
