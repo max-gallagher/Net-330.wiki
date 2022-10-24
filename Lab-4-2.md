@@ -25,3 +25,13 @@ Counseling: 150 ips
 -Edge Switches will be north wing, south wing, and counseling center 
 
 ` Use 2960 switches `
+
+-Core Switches will be North-Core, South-Core, and Data-Center-Core
+
+` Use 2960 switches `
+
+- For DNS and DHCP add 2 servers
+
+- Add Hospital Router in the Distribution Layer
+
+` Use 3560 Multilayer Switch `
