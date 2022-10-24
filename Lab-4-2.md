@@ -1,6 +1,6 @@
 ## Design 
 
-# (Creating your subnet table)
+### (Creating your subnet table)
 
 -Keep in mind how many vlans you are going to be using
 
