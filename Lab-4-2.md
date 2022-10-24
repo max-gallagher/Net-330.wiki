@@ -1,6 +1,6 @@
 ## Design 
 
-### (Creating your subnet table)
+### Creating your subnet table
 
 -Keep in mind how many vlans you are going to be using
 
@@ -18,4 +18,10 @@ Office: 3800 ips
 
 Counseling: 150 ips
 
+### Network Design
 
+-Create Distribution, Core, and Edge boundaries
+
+-Edge Switches will be north wing, south wing, and counseling center 
+
+` Use 2960 switches `
