@@ -1,4 +1,6 @@
-## Design (Creating your subnet table)
+## Design 
+
+# (Creating your subnet table)
 
 -Keep in mind how many vlans you are going to be using
 
@@ -9,6 +11,11 @@
 -With 4 vlans 
 
 Clinic: 300 ips
+
 Visitor: 300 ips
+
 Office: 3800 ips
+
 Counseling: 150 ips
+
+
