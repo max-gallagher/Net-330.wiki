@@ -37,3 +37,29 @@ Counseling: 150 ips
 ` Use 3560 Multilayer Switch `
 
 ## Build
+
+### Multilayer Switch (Distribution/Border Layer)
+
+-Enable Routing
+
+`ip routing`
+
+-Add vlans
+
+`interface vlan x` (x = vlan number)
+
+-Configure ips for each vlan (this is after running the interface command for the specific vlan)
+
+`ip address xxx.xxx.xxx.xxx 255.255.255.0`
+
+-Run `no shutdown`
+
+-Configure trunk ports
+
+### Configure North Core Switch
+
+-Add vlans
+
+`switchport access vlan x` (x = vlan number)
+
+-Configure trunk ports to connect to router and edge switch
