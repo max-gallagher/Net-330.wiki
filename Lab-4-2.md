@@ -63,3 +63,41 @@ Counseling: 150 ips
 `switchport access vlan x` (x = vlan number)
 
 -Configure trunk ports to connect to router and edge switch
+
+-Copy to south core switch
+
+### Configure North Wing Edge Switch
+
+-Assign ports to each vlan
+
+(in the context of the lab it is 6 ports to clinic, 4 ports to visitor, and 6 ports to office)
+
+### Configure Data-Center-Core Switch
+
+-Connect to the router (remember no trunk)
+
+### Configure DHCP Server 
+
+-Assign DHCP ip address and default gateway
+
+-Create a DHCP pool for each VLAN and turn DHCP service on
+
+-Connect to Data Center Core switch
+
+_If any issues come up try checking lab 3-3 for instructions_
+
+### Config DNS
+
+-Assign ip to DNS Server
+
+-Connect to Data Center Core 
+
+-Enable DNS
+
+-Create a servers by tunning the `ns.station-number-word.com Address: xxx.xxx.xxx.xxx` and `dhcp.station-number-word.com Address: xxx.xxx.xxx.xxx` commands
+
+## Issues Encountered
+
+-When configuring data-center-core switch I accidentally connected through a trunk port
+-Messed up when routing ips
+-Messed up in initial DHCP config due to default gateway
