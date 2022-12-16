@@ -32,3 +32,8 @@ Link to a subnet/wildcard [Cheat Sheet](https://nsrc.org/workshops/2009/summer/p
 
 `network 10.3.1.0 0.0.0.7 area 0`
 
+## Command List
+
+`router ospf (instance-id)`
+
+`network (net-addr) (wildcard-mask) area (area-number)`
