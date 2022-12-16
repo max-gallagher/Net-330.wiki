@@ -1,3 +1,3 @@
-# #### ### OSPF  OSPF 
+# OSPF 
 
 Configuration
