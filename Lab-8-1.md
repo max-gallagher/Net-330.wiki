@@ -2,9 +2,15 @@
 
 ## OSPF Configuration
 
+### Prerequisite
+
 - Enable and properly configure IP address for the port you are using
 
+### Set up ospf instance
+
 - Then run `router ospf (instance-id)` _(Generally you can just make the instance ID 1)_
+
+### Set network address for the OSPF
 
 - Then set up the network with `network (net-addr) (wildcard-mask) area (area-number)` _(The wildcard mask is what you get when you subtract each of the 4 sections of a subnet by 255) _ 
 
