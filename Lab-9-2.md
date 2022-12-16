@@ -6,10 +6,10 @@
 
 - Second identify peers by setting their IP as a neighbor with `neighbor (peer IP) remote-as (peer AS)` _(for the peers IP use the IP of whatever interface is being used to connect to the router you are using)_
 
-- Third you identify any external networks with `network (network address) mask (subnet mask)` _(this is just like with ospf)_
+- Third you identify any external networks with `network (network address) mask (subnet mask)` 
 
 
-## Command List
+## Command List/example format
 
 `router bgp (AS num)`
 
